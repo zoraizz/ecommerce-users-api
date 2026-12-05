@@ -11,7 +11,6 @@ function hashPassword(password) {
   return `${salt}:${hash}`;
 }
 
-// POST /users -> register a new user
 app.post('/users', async (req, res) => {
   const { name, email, password } = req.body || {};
 
